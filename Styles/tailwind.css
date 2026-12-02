@@ -1,0 +1,4 @@
+@import "tailwindcss" source("..");
+
+@source not "../bin";
+@source not "../obj";

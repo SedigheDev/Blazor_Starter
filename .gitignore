@@ -1,0 +1,7 @@
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.suo
+node_modules/
+/wwwroot/css/tailwind.css

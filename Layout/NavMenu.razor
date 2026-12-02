@@ -1,0 +1,29 @@
+﻿<div class="flex min-h-14 items-center justify-between bg-black/40 px-4 text-white">
+    <a class="flex min-h-11 items-center text-lg focus-visible:outline-2 focus-visible:outline-offset-2" href="" @onclick="CloseNavMenu">BlazorApp</a>
+    <button class="flex size-11 cursor-pointer items-center justify-center rounded border border-white/40 bg-white/10 hover:bg-white/20 focus-visible:outline-2 focus-visible:outline-offset-2 sm:hidden"
+            type="button" aria-label="Navigation menu" aria-controls="main-navigation"
+            aria-expanded="@(navMenuOpen ? "true" : "false")" @onclick="ToggleNavMenu">
+        <span class="flex flex-col gap-1 [&>span]:h-0.5 [&>span]:w-5 [&>span]:bg-current" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+    </button>
+</div>
+
+<nav id="main-navigation" aria-label="Main navigation"
+     class="@(navMenuOpen ? "block" : "hidden") space-y-2 px-3 py-4 sm:block sm:max-h-[calc(100dvh-3.5rem)] sm:overflow-y-auto">
+    <NavLink class="@NavLinkClasses" href="" Match="NavLinkMatch.All" @onclick="CloseNavMenu">Home</NavLink>
+    <NavLink class="@NavLinkClasses" href="counter" @onclick="CloseNavMenu">Counter</NavLink>
+    <NavLink class="@NavLinkClasses" href="weather" @onclick="CloseNavMenu">Weather</NavLink>
+</nav>
+
+@code {
+    private const string NavLinkClasses = "flex min-h-12 items-center rounded px-4 text-sm text-slate-200 hover:bg-white/10 hover:text-white focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-white [&.active]:bg-white/30 [&.active]:font-semibold [&.active]:text-white";
+
+    private bool navMenuOpen;
+
+    private void ToggleNavMenu() => navMenuOpen = !navMenuOpen;
+
+    private void CloseNavMenu() => navMenuOpen = false;
+}

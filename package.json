@@ -1,0 +1,14 @@
+{
+  "name": "blazor-starter",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --kill-others --names tailwind,blazor \"npm:watch:css\" \"dotnet watch --non-interactive run\"",
+    "build:css": "tailwindcss -i ./Styles/tailwind.css -o ./wwwroot/css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./Styles/tailwind.css -o ./wwwroot/css/tailwind.css --minify --watch=always"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "concurrently": "10.0.6",
+    "tailwindcss": "4.3.5"
+  }
+}

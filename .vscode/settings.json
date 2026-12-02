@@ -1,0 +1,22 @@
+{
+    "editor.tabSize": 4,
+    "editor.formatOnSave": true,
+    "[aspnetcorerazor]": {
+        "editor.quickSuggestions": {
+            "other": "on",
+            "comments": "off",
+            "strings": "on"
+        }
+    },
+    "emmet.includeLanguages": {
+        "aspnetcorerazor": "html"
+    },
+    "tailwindCSS.includeLanguages": {
+        "aspnetcorerazor": "html"
+    },
+    "tailwindCSS.emmetCompletions": true,
+    "tailwindCSS.experimental.configFile": "Styles/tailwind.css",
+    "files.associations": {
+        "**/Styles/tailwind.css": "tailwindcss"
+    }
+}
